@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Roboto';
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 100px;
+  background-color: #1f2937;
+  color: white;
+}
+.header-links {
+  display: flex;
+  gap: 2rem;
+}
+.header-content {
+  background: #1f2937;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  padding: 80px 100px;
+  gap: 40px;
+}
+.desc-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  text-align: left;
+  gap: 12px;
+}
+p {
+  font-size: 18px;
+  color: #d1d5db;
+  font-weight: 400;
+  margin-top: 10px;
+}
+h1 {
+  font-size: 48px;
+  color: #f9faf8;
+  font-weight: 900;
+}
+button {
+  background-color: #3882f6;
+  border: none;
+  font-size: 18px;
+  color: white;
+  padding: 5px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.image-container {
+  flex: 1;
+  background-color: rgba(128, 126, 126, 0.397);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.section-one {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  margin: 5rem;
+}
+.section-content-wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.section-image {
+  width: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+.section-image p {
+  font-size: 14px;
+  color: black;
+  text-align: center;
+}
+.image-div {
+  border: 2px solid #3882f6;
+  width: 100px;
+  height: 100px;
+  border-radius: 10px;
+}
+
+.section-two {
+  padding: 10rem 35rem;
+  background-color: #e5e7eb;
+  position: relative;
+}
+.section-two h2 {
+  font-style: italic;
+  font-weight: 300;
+  font-size: 36px;
+}
+.section-two h5 {
+  font-size: 18px;
+  position: absolute;
+  right: 35rem;
+}
+.section-three {
+  display: flex;
+  justify-content: center;
+  padding: 5rem 10rem;
+}
+.section-three-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  background-color: #3882f6;
+  padding: 2rem 5rem;
+  border-radius: 5px;
+  gap: 5rem;
+}
+.info-wrap h3 {
+  color: white;
+  font-size: 18px;
+}
+.info-wrap p {
+  font-size: 16px;
+}
+.section-three-content button {
+  border: 2px solid white;
+  padding: 5px 25px;
+  font-size: 16px;
+  cursor: pointer;
+}
+footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #1f2937;
+  padding: 1.5rem;
+}
